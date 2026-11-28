@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qasa · Heladas a 3 km</title>
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">❄</span>
+    <div>
+      <h1>Qasa</h1>
+      <p>Alertas de helada y frío, valle por valle, a 3 km con IA</p>
+    </div>
+  </div>
+  <nav id="tabs">
+    <button data-perfil="agricultor" class="active">🌱 Agricultor</button>
+    <button data-perfil="andinista">🏔 Andinista</button>
+    <button data-perfil="municipio">🏛 Municipio</button>
+  </nav>
+</header>
+
+<main>
+  <aside id="panel">
+    <div id="run" class="run"></div>
+    <div id="lista"></div>
+  </aside>
+
+  <section id="mapwrap">
+    <div id="controls">
+      <label>Capa
+        <select id="capa"></select>
+      </label>
+      <label class="grow">Hora <span id="horaLbl"></span>
+        <input id="hora" type="range" min="0" max="0" value="0">
+      </label>
+      <label class="chk"><input id="minimo" type="checkbox"> Mínima del período</label>
+    </div>
+    <div id="map"></div>
+    <div id="legend"></div>
+  </section>
+
+  <aside id="detalle" class="hidden">
+    <button id="cerrar" aria-label="Cerrar">×</button>
+    <div id="detalleBody"></div>
+  </aside>
+</main>
+
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

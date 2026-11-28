@@ -1,0 +1,14 @@
+services:
+  qasa:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      QASA_SOURCE: ${QASA_SOURCE:-gfs}       # gfs = Open-Meteo en vivo | replay = test.npz
+      QASA_TTL_HOURS: "3"
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - ./data:/srv/data:ro
+      - qasa-cache:/srv/.cache
+    restart: unless-stopped
+volumes:
+  qasa-cache:
