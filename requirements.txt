@@ -1,0 +1,13 @@
+# Modelo (entrenamiento + inferencia)
+numpy>=1.26
+pandas>=2.1
+torch>=2.2
+# Producto
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31
+# Opcional: mensajes redactados por Claude (?llm=1). Sin API key se usan plantillas.
+anthropic>=0.70
+# Tests
+pytest>=8.0
+httpx>=0.27
