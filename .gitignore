@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# data oficial de Kaggle (no se sube, ver data/README.md)
+data/*.npz
+data/*.csv
+data_synth/
+submission*.csv
+# pesos: se suben sólo los finales (ver models/README.md)
+models/*.tmp
+.env
