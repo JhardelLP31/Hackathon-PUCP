@@ -1,0 +1,33 @@
+{
+  "_nota": "Coordenadas aproximadas (centro poblado / punto de ruta). Sólo se muestran los que caen dentro del dominio de 3 km. Agrega tus comunidades aquí.",
+  "lugares": [
+    {"id": "huaraz", "nombre": "Huaraz", "provincia": "Huaraz", "tipo": "ciudad", "lat": -9.527, "lon": -77.528},
+    {"id": "independencia", "nombre": "Independencia", "provincia": "Huaraz", "tipo": "ciudad", "lat": -9.515, "lon": -77.535},
+    {"id": "pira", "nombre": "Pira", "provincia": "Huaraz", "tipo": "comunidad", "lat": -9.584, "lon": -77.709},
+    {"id": "recuay", "nombre": "Recuay", "provincia": "Recuay", "tipo": "ciudad", "lat": -9.722, "lon": -77.456},
+    {"id": "catac", "nombre": "Cátac", "provincia": "Recuay", "tipo": "comunidad", "lat": -9.802, "lon": -77.430},
+    {"id": "aija", "nombre": "Aija", "provincia": "Aija", "tipo": "comunidad", "lat": -9.781, "lon": -77.610},
+    {"id": "marcara", "nombre": "Marcará", "provincia": "Carhuaz", "tipo": "comunidad", "lat": -9.322, "lon": -77.600},
+    {"id": "vicos", "nombre": "Vicos", "provincia": "Carhuaz", "tipo": "comunidad", "lat": -9.335, "lon": -77.565},
+    {"id": "carhuaz", "nombre": "Carhuaz", "provincia": "Carhuaz", "tipo": "ciudad", "lat": -9.282, "lon": -77.646},
+    {"id": "yungay", "nombre": "Yungay", "provincia": "Yungay", "tipo": "ciudad", "lat": -9.139, "lon": -77.744},
+    {"id": "caraz", "nombre": "Caraz", "provincia": "Huaylas", "tipo": "ciudad", "lat": -9.048, "lon": -77.810},
+    {"id": "chacas", "nombre": "Chacas", "provincia": "Asunción", "tipo": "comunidad", "lat": -9.162, "lon": -77.366},
+    {"id": "huari", "nombre": "Huari", "provincia": "Huari", "tipo": "ciudad", "lat": -9.347, "lon": -77.171},
+    {"id": "chavin", "nombre": "Chavín de Huántar", "provincia": "Huari", "tipo": "comunidad", "lat": -9.587, "lon": -77.177},
+    {"id": "san_marcos", "nombre": "San Marcos", "provincia": "Huari", "tipo": "comunidad", "lat": -9.522, "lon": -77.157},
+    {"id": "pomabamba", "nombre": "Pomabamba", "provincia": "Pomabamba", "tipo": "ciudad", "lat": -8.820, "lon": -77.461},
+    {"id": "piscobamba", "nombre": "Piscobamba", "provincia": "Mariscal Luzuriaga", "tipo": "comunidad", "lat": -8.862, "lon": -77.358},
+    {"id": "sihuas", "nombre": "Sihuas", "provincia": "Sihuas", "tipo": "comunidad", "lat": -8.555, "lon": -77.631},
+    {"id": "corongo", "nombre": "Corongo", "provincia": "Corongo", "tipo": "comunidad", "lat": -8.567, "lon": -77.899},
+    {"id": "chiquian", "nombre": "Chiquián", "provincia": "Bolognesi", "tipo": "comunidad", "lat": -10.152, "lon": -77.157},
+    {"id": "casma", "nombre": "Casma", "provincia": "Casma", "tipo": "ciudad", "lat": -9.474, "lon": -78.306},
+    {"id": "huarmey", "nombre": "Huarmey", "provincia": "Huarmey", "tipo": "ciudad", "lat": -10.068, "lon": -78.152},
+    {"id": "laguna69", "nombre": "Laguna 69 (ruta)", "provincia": "Yungay", "tipo": "ruta", "lat": -9.012, "lon": -77.611},
+    {"id": "churup", "nombre": "Laguna Churup (ruta)", "provincia": "Huaraz", "tipo": "ruta", "lat": -9.480, "lon": -77.430},
+    {"id": "ishinca", "nombre": "Base Ishinca (ruta)", "provincia": "Huaraz", "tipo": "ruta", "lat": -9.370, "lon": -77.460},
+    {"id": "pisco", "nombre": "Campamento Nevado Pisco (ruta)", "provincia": "Yungay", "tipo": "ruta", "lat": -8.995, "lon": -77.630},
+    {"id": "huascaran", "nombre": "Refugio Huascarán (ruta)", "provincia": "Yungay", "tipo": "ruta", "lat": -9.110, "lon": -77.600},
+    {"id": "pastoruri", "nombre": "Glaciar Pastoruri (ruta)", "provincia": "Recuay", "tipo": "ruta", "lat": -9.920, "lon": -77.180}
+  ]
+}
